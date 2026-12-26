@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Afridef Language School in Umuahia helps learners build confidence in foreign languages through practical lessons.">
+<title>Afridef Language School | Learn Beyond Borders</title>
+<style>
+:root{--orange:#f28c28;--green:#167447;--deep:#103d2b;--cream:#fffaf3;--ink:#17251e;--muted:#66736b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid #edf0eb}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.08rem;letter-spacing:-.4px}.mark{width:39px;height:39px;border-radius:12px;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:900}.brand b{color:var(--orange)}
+.links{display:flex;align-items:center;gap:25px;font-size:.92rem;color:#435047}.links a:hover{color:var(--green)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:9px;background:var(--orange);color:#fff;font-weight:800;border:0;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(.96)}.btn.green{background:var(--green)}.btn.outline{background:transparent;color:var(--green);border:1px solid #b9d4c5}
+.menu{display:none;background:none;border:0;font-size:1.5rem;color:var(--deep)}
+.hero{background:linear-gradient(115deg,#fffaf3 0%,#fff 57%,#eff8f1 100%);padding:76px 0 68px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-weight:800;font-size:.78rem;letter-spacing:1.5px;text-transform:uppercase}.dot{width:8px;height:8px;background:var(--orange);border-radius:50%}
+h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.04;letter-spacing:-2.8px;margin:18px 0}.accent{color:var(--green)}.hero p{font-size:1.1rem;color:var(--muted);max-width:560px;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-art{min-height:390px;border-radius:28px;background:var(--green);position:relative;display:grid;place-items:center;overflow:hidden;box-shadow:0 22px 55px #164e3022}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #ffffff35;border-radius:50%;width:310px;height:310px}.hero-art:after{width:430px;height:430px}
+.globe{font-size:8rem;z-index:1;filter:drop-shadow(0 12px 8px #092a1c55)}.bubble{position:absolute;background:#fff;color:var(--deep);padding:12px 16px;border-radius:12px;font-weight:800;box-shadow:0 8px 25px #0002;z-index:2}.b1{top:48px;left:25px}.b2{right:22px;top:145px}.b3{bottom:45px;left:45px;background:var(--orange);color:#fff}
+section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.kicker{color:var(--orange);font-size:.78rem;letter-spacing:1.6px;text-transform:uppercase;font-weight:900}.section-head h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-1.3px;margin:10px 0}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid #e8eee9;border-radius:17px;padding:25px;background:#fff;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 35px #153e2810}.icon{width:48px;height:48px;border-radius:13px;background:#fff1e2;display:grid;place-items:center;font-size:1.5rem}.card h3{margin:16px 0 7px}.card p{color:var(--muted);margin:0;font-size:.95rem}
+.about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}.about-panel{background:var(--green);color:#fff;border-radius:22px;padding:36px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between}.about-panel strong{font-size:2rem;line-height:1.15}.about-panel span{color:#d8eee1}.about-copy h2{font-size:2.5rem;line-height:1.1;letter-spacing:-1px;margin:12px 0}.about-copy p{color:var(--muted)}.ticks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}.ticks span:before{content:"✓";color:var(--green);font-weight:900;margin-right:8px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{text-align:center;padding:20px}.number{margin:auto;width:46px;height:46px;border-radius:50%;background:var(--orange);color:white;display:grid;place-items:center;font-weight:900}
+.cta{background:var(--deep);color:white;padding:58px 0}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{font-size:2.2rem;line-height:1.12;margin:0 0 8px}.cta p{color:#d4e3d9;margin:0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact-box{padding:28px;border:1px solid #e7eee9;border-radius:18px}.contact-box h3{margin-top:0}.detail{display:flex;gap:12px;margin:18px 0;color:var(--muted)}.detail b{color:var(--ink);display:block}
+footer{background:#0b2d20;color:#d4e3d9;padding:25px 0;font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot b{color:#fff}
+@media(max-width:760px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:20px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid #eee}.links.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero{padding:55px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-art{min-height:290px}.globe{font-size:6rem}.cards,.steps{grid-template-columns:1fr}.cta-inner{align-items:flex-start;flex-direction:column}.ticks{grid-template-columns:1fr 1fr}section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="mark">A</span><span>AFRIDEF <b>LANGUAGE SCHOOL</b></span></a>
+<button class="menu" aria-label="Open navigation" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+<nav class="links"><a href="#home">Home</a><a href="#courses">Languages</a><a href="#about">About</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav>
+<a class="btn green" href="https://wa.me/2348063672881?text=Hello%20Afridef%20Language%20School%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div>
+<div class="eyebrow"><span class="dot"></span> Umuahia • Learn with confidence</div>
+<h1>Open your world.<br><span class="accent">Speak a new</span> language.</h1>
+<p>Build real-world communication skills with Afridef Language School. Take the next step towards connecting with people, cultures and opportunities around the world.</p>
+<div class="actions"><a class="btn" href="https://wa.me/2348063672881?text=Hello%2C%20I%20want%20to%20learn%20a%20foreign%20language." target="_blank" rel="noopener">Start learning today ↗</a><a class="btn outline" href="#courses">Explore languages</a></div>
+</div><div class="hero-art" aria-label="Language learning illustration"><span class="bubble b1">Bonjour!</span><span class="bubble b2">¡Hola!</span><span class="globe">🌍</span><span class="bubble b3">你好 · Hello</span></div></div></section>
+<section id="courses"><div class="wrap"><div class="section-head"><div class="kicker">Explore new languages</div><h2>Find the language that moves you</h2><p>Learn to communicate across borders with lessons designed to build confidence and practical ability.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">🇫🇷</div><h3>French</h3><p>Build everyday speaking, listening, reading and writing skills in French.</p></div>
+<div class="card"><div class="icon">🇪🇸</div><h3>Spanish</h3><p>Discover a widely spoken language and learn to communicate naturally.</p></div>
+<div class="card"><div class="icon">🇩🇪</div><h3>German</h3><p>Develop a strong foundation for study, travel and everyday communication.</p></div>
+<div class="card"><div class="icon">🇨🇳</div><h3>Chinese</h3><p>Start learning Mandarin sounds, useful expressions and basic conversation.</p></div>
+<div class="card"><div class="icon">🇬🇧</div><h3>English</h3><p>Strengthen your fluency, vocabulary and confidence in communication.</p></div>
+<div class="card"><div class="icon">🌐</div><h3>Other languages</h3><p>Ask us about other language options and available learning programmes.</p></div>
+</div></div></section>
+<section class="about" id="about"><div class="wrap about-grid"><div class="about-panel"><span>AFRIDEF LANGUAGE SCHOOL</span><strong>More than words.<br>More opportunities.</strong><span>Learn • Practise • Connect</span></div><div class="about-copy"><div class="kicker">About Afridef</div><h2>Your journey to a new language starts here.</h2><p>Afridef Language School is a language-learning centre based in Umuahia, helping learners take practical steps towards speaking foreign languages. Whether your goal is personal growth, travel, education or career development, we are here to help you get started.</p><div class="ticks"><span>Practical learning</span><span>Supportive guidance</span><span>Communication focus</span><span>Beginner-friendly start</span></div><a class="btn green" href="#contact">Talk to our team</a></div></div></section>
+<section id="how"><div class="wrap"><div class="section-head"><div class="kicker">Simple steps</div><h2>Start learning in three steps</h2><p>Getting started is simple. Contact us and we will guide you through the next step.</p></div><div class="steps"><div class="step"><div class="number">1</div><h3>Choose a language</h3><p>Tell us which language you want to learn and your current level.</p></div><div class="step"><div class="number">2</div><h3>Make an enquiry</h3><p>Contact us on WhatsApp to ask about classes, schedules and fees.</p></div><div class="step"><div class="number">3</div><h3>Begin your journey</h3><p>Get the details you need and take your first step towards fluency.</p></div></div></div></section>
+<section class="cta"><div class="wrap cta-inner"><div><h2>Ready to speak a new language?</h2><p>Let’s help you take your first step. Reach out to Afridef today.</p></div><a class="btn" href="https://wa.me/2348063672881?text=Hello%20Afridef%2C%20please%20tell%20me%20how%20to%20enrol." target="_blank" rel="noopener">Chat with us on WhatsApp ↗</a></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><div class="kicker">Get in touch</div><h2>Let’s talk about your learning goals</h2><p>Contact Afridef Language School for course information and enrolment enquiries.</p></div><div class="contact-grid"><div class="contact-box"><h3>Contact information</h3><div class="detail"><span>📍</span><div><b>Location</b>Umuahia, Abia State, Nigeria</div></div><div class="detail"><span>💬</span><div><b>WhatsApp</b>0806 367 2881</div></div><a class="btn green" href="https://wa.me/2348063672881?text=Hello%20Afridef%20Language%20School." target="_blank" rel="noopener">Message us on WhatsApp</a></div><div class="contact-box"><h3>Send an enquiry</h3><p style="color:#66736b">Tap below to tell us what language you are interested in. We’ll open a WhatsApp message for you.</p><a class="btn" href="https://wa.me/2348063672881?text=Hello%20Afridef%20Language%20School.%20I%20am%20interested%20in%20your%20language%20classes.%20Please%20send%20me%20more%20information." target="_blank" rel="noopener">Make an enquiry ↗</a></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> <b>Afridef Language School</b>. All rights reserved.</span><span>Learn beyond borders. 🌍</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));</script>
+</body></html>
