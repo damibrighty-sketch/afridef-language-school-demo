@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://damibrighty-sketch.github.io/afridef-language-school-demo/sitemap.xml
